@@ -45,7 +45,7 @@ fi
 
 done
 
-#sed -i 's/\r$//' Chit03_AddressBook_View_Modify.sh
+#sed -i 's/\r$//' 03_AddressBook_View_Modify.sh
 
 # 1. Use the following commands to check the files and compiler:
 #    ls
@@ -57,8 +57,8 @@ done
 
 # Practical 3 - Shell Programming (Address Book)
 # Steps to Execute:
-# chmod +x Chit03_AddressBook_View_Modify.sh
-# ./Chit03_AddressBook_View_Modify.sh
+# chmod +x 03_AddressBook_View_Modify.sh
+# ./03_AddressBook_View_Modify.sh
 #
 # 1. Select option 1 to create the address book.
 # 2. Exit the program.

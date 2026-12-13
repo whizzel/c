@@ -89,7 +89,7 @@ Total Page Faults = 6
 Practical 9 - FIFO Page Replacement Algorithm
 Steps to Execute:
 
-gcc Chit09_FIFO_Page_Replacement.c -o p9
+gcc 09_FIFO_Page_Replacement.c -o p9
 ./p9
 
 1. Compile the program using GCC.

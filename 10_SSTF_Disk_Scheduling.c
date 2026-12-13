@@ -78,7 +78,7 @@ Total Seek Movement = 236 cylinders
 Practical 10 - SSTF Disk Scheduling Algorithm
 Steps to Execute:
 
-gcc Chit10_SSTF_Disk_Scheduling.c -o p10
+gcc 10_SSTF_Disk_Scheduling.c -o p10
 ./p10
 
 1. Compile the program using GCC.

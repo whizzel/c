@@ -63,7 +63,7 @@ int main()
     return 0;
 }
 //for linux alligment
-//sed -i 's/\r$//' Chit02_Zombie_Process.c
+//sed -i 's/\r$//' 02_Zombie_Process.c
 
 /*
 1. Use the following commands to check the files and compiler:
@@ -79,7 +79,7 @@ int main()
 Practical 2 - Zombie Process
 Steps to Execute:
 
-gcc Chit02_Zombie_Process.c -o p2
+gcc 02_Zombie_Process.c -o p2
 ./p2
 
 1. Compile the C program using GCC.

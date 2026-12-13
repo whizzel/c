@@ -86,7 +86,7 @@ int main()
 Practical 5 - Producer Consumer Problem
 Steps to Execute:
 
-gcc Chit05_ProducerConsumer_10_Items.c -o p5 -pthread
+gcc 05_ProducerConsumer_10_Items.c -o p5 -pthread
 ./p5
 
 1. Compile the program using GCC with the pthread library.

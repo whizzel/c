@@ -13,7 +13,7 @@ void *producer(void *arg)
 {
     int i;
 
-    for(i = 1; i <= 7; i++)
+    for(i = 1; i <= 5; i++)
     {
         sem_wait(&empty);
         pthread_mutex_lock(&mutex);
@@ -34,7 +34,7 @@ void *consumer(void *arg)
 {
     int i, item;
 
-    for(i = 1; i <= 7; i++)
+    for(i = 1; i <= 5; i++)
     {
         sem_wait(&full);
         pthread_mutex_lock(&mutex);
@@ -74,34 +74,30 @@ int main()
 }
 
 /*
-========== SAMPLE DETAILS ==========
+========== PRACTICAL DETAILS ==========
 
 Buffer Size: 5
-Producer Items: 7
-Consumer Items: 7
+Producer Items: 5
+Consumer Items: 5
 
 Initial Values:
 empty = 5
-full = 0
+full  = 0
 
 Expected Output (order may vary):
 
 Produced: 1
-Produced: 2
-Produced: 3
-Produced: 4
-Produced: 5
 Consumed: 1
+Produced: 2
 Consumed: 2
-Produced: 6
-Produced: 7
+Produced: 3
 Consumed: 3
+Produced: 4
 Consumed: 4
+Produced: 5
 Consumed: 5
-Consumed: 6
-Consumed: 7
 
-====================================
+========================================
 */
 
 /*
@@ -115,15 +111,15 @@ Consumed: 7
 */
 
 /*
-Practical 12 - Producer Consumer Problem
+Practical 8 - Producer Consumer Problem
 Steps to Execute:
 
-gcc Chit12_ProducerConsumer_7_Items.c -o p12 -pthread
-./p12
+gcc 08_ProducerConsumer_5_Items.c -o p8 -pthread
+./p8
 
 1. Compile the program using GCC with the pthread library.
 2. Execute the program.
-3. Observe the producer generating items.
-4. Observe the consumer consuming items.
-5. Verify synchronization using semaphores and mutex.
+3. Observe the producer inserting items into the buffer.
+4. Observe the consumer removing items from the buffer.
+5. Verify synchronization between producer and consumer.
 */

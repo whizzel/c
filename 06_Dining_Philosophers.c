@@ -83,7 +83,7 @@ int main()
 Practical 6 - Dining Philosophers Problem
 Steps to Execute:
 
-gcc Chit06_Dining_Philosophers.c -o p6 -pthread
+gcc 06_Dining_Philosophers.c -o p6 -pthread
 ./p6
 
 1. Compile the program using GCC with the pthread library.
