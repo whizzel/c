@@ -13,7 +13,7 @@ void *producer(void *arg)
 {
     int i;
 
-    for(i = 1; i <= 5; i++)
+    for(i = 1; i <= 10; i++)
     {
         sem_wait(&empty);
         pthread_mutex_lock(&mutex);
@@ -34,7 +34,7 @@ void *consumer(void *arg)
 {
     int i, item;
 
-    for(i = 1; i <= 5; i++)
+    for(i = 1; i <= 10; i++)
     {
         sem_wait(&full);
         pthread_mutex_lock(&mutex);
@@ -57,7 +57,6 @@ int main()
 
     sem_init(&empty, 0, 5);
     sem_init(&full, 0, 0);
-
     pthread_mutex_init(&mutex, NULL);
 
     pthread_create(&p, NULL, producer, NULL);
@@ -74,33 +73,6 @@ int main()
 }
 
 /*
-========== PRACTICAL DETAILS ==========
-
-Buffer Size: 5
-Producer Items: 5
-Consumer Items: 5
-
-Initial Values:
-empty = 5
-full  = 0
-
-Expected Output (order may vary):
-
-Produced: 1
-Consumed: 1
-Produced: 2
-Consumed: 2
-Produced: 3
-Consumed: 3
-Produced: 4
-Consumed: 4
-Produced: 5
-Consumed: 5
-
-========================================
-*/
-
-/*
 1. Use the following commands to check the files and compiler:
    ls
    gcc --version
@@ -111,15 +83,15 @@ Consumed: 5
 */
 
 /*
-Practical 8 - Producer Consumer Problem
+Practical 5 - Producer Consumer Problem
 Steps to Execute:
 
-gcc OS_practical8.c -o p8 -pthread
-./p8
+gcc Chit05_ProducerConsumer_10_Items.c -o p5 -pthread
+./p5
 
 1. Compile the program using GCC with the pthread library.
 2. Execute the program.
-3. Observe the producer inserting items into the buffer.
-4. Observe the consumer removing items from the buffer.
-5. Verify synchronization between producer and consumer.
+3. Observe the producer generating items.
+4. Observe the consumer consuming items.
+5. Verify synchronization using semaphores and mutex.
 */

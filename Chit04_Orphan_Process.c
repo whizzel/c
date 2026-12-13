@@ -87,7 +87,7 @@ int main()
 Practical 4 - Orphan Process
 Steps to Execute:
 
-gcc OS_practical4.c -o p4
+gcc Chit04_Orphan_Process.c -o p4
 ./p4
 
 1. Compile the C program using GCC.

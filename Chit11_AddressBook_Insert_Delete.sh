@@ -49,7 +49,7 @@ do
 
 done
 
-#sed -i 's/\r$//' OS_practical11.sh
+#sed -i 's/\r$//' Chit11_AddressBook_Insert_Delete.sh
 
 # 1. Use the following commands to check the files and compiler:
 #    ls
@@ -61,8 +61,8 @@ done
 
 # Practical 11 - Shell Programming (Address Book)
 # Steps to Execute:
-# chmod +x OS_practical11.sh
-# ./OS_practical11.sh
+# chmod +x Chit11_AddressBook_Insert_Delete.sh
+# ./Chit11_AddressBook_Insert_Delete.sh
 #
 # 1. Select option 1 to create the address book.
 # 2. Select option 2 to insert a record.

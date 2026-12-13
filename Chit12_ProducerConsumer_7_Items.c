@@ -118,7 +118,7 @@ Consumed: 7
 Practical 12 - Producer Consumer Problem
 Steps to Execute:
 
-gcc OS_practical12.c -o p12 -pthread
+gcc Chit12_ProducerConsumer_7_Items.c -o p12 -pthread
 ./p12
 
 1. Compile the program using GCC with the pthread library.

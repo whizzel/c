@@ -47,12 +47,12 @@ do
 done
 
 # If a Windows line-ending error occurs, run:
-# sed -i 's/\r$//' OS_practical1.sh
+# sed -i 's/\r$//' Chit01_AddressBook_Insert_Delete.sh
 
 # Practical 1 - Shell Programming (Address Book)
 # Steps to Execute:
-# chmod +x OS_practical1.sh
-# ./OS_practical1.sh
+# chmod +x Chit01_AddressBook_Insert_Delete.sh
+# ./Chit01_AddressBook_Insert_Delete.sh
 # 1. Select option 1 to create the address book.
 # 2. Select option 2 to insert a record; enter ID, Name and Phone Number.
 # 3. Select option 2 again to insert another record.

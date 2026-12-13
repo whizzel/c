@@ -138,7 +138,7 @@ SAFE
 Practical 7 - Banker's Algorithm
 Steps to Execute:
 
-gcc OS_practical7.c -o p7
+gcc Chit07_Bankers_Algorithm.c -o p7
 ./p7
 
 1. Compile the program using GCC.
